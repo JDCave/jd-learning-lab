@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "02-data-modeling",
+  "title": "结构体、枚举与模式匹配",
+  "order": 20,
+  "stage": "core",
+  "kind": "concept",
+  "estimatedMinutes": 60,
+  "coreConceptIds": [
+    "C2"
+  ]
+}

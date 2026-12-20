@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "00-guide",
+  "title": "Rust 核心学习指南",
+  "order": 0,
+  "stage": "core",
+  "kind": "guide",
+  "estimatedMinutes": 30,
+  "coreConceptIds": []
+}

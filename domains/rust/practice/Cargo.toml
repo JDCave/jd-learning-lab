@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = [
+  "ownership-01",
+  "data-modeling-01",
+  "traits-generics-01",
+  "errors-01",
+  "collections-01",
+  "mvp-expense-report",
+]

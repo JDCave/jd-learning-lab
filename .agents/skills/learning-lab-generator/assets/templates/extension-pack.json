@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "<pack-id>",
+  "title": "<Extension pack title>",
+  "stage": "extension",
+  "chapterId": "<existing-core-chapter-id>",
+  "delayedConceptIds": [
+    "D1"
+  ],
+  "topics": [
+    "<Extension topic>"
+  ],
+  "estimatedMinutes": 90
+}

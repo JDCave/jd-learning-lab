@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "hash-window-advanced",
+  "title": "双指针窗口、单调结构与缓存设计",
+  "stage": "extension",
+  "chapterId": "02-hash-two-pointers",
+  "delayedConceptIds": [
+    "D3"
+  ],
+  "topics": [
+    "三数之和",
+    "盛最多水的容器",
+    "寻找重复数（快慢指针）",
+    "最小覆盖子串",
+    "字符串排列",
+    "滑动窗口最大值",
+    "单调栈",
+    "单调队列",
+    "每日温度",
+    "哈希函数与冲突处理",
+    "链地址法与开放寻址",
+    "扩容与再哈希",
+    "LRU 缓存",
+    "LFU 缓存",
+    "O(1) 时间插入删除和随机获取",
+    "最小栈",
+    "循环队列"
+  ],
+  "estimatedMinutes": 180
+}

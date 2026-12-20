@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "dp-knapsack-sequence-advanced-01",
+  "title": "背包、序列与编辑距离动态规划",
+  "stage": "extension",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C5",
+    "D1"
+  ],
+  "estimatedMinutes": 110,
+  "editablePaths": [
+    "src"
+  ]
+}

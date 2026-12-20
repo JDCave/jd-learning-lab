@@ -1,0 +1,10 @@
+{
+  "name": "learning-lab",
+  "private": true,
+  "scripts": {
+    "lab:start": "node platform/cli.mjs start",
+    "lab:verify": "node platform/cli.mjs verify",
+    "lab:status": "node platform/cli.mjs status",
+    "lab:doctor": "node platform/cli.mjs doctor"
+  }
+}

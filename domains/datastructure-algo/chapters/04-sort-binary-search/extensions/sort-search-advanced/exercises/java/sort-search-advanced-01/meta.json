@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "sort-search-advanced-01",
+  "title": "逆序对、二分变体与分治",
+  "stage": "extension",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C4"
+  ],
+  "estimatedMinutes": 90,
+  "editablePaths": [
+    "src"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "sort-search-01",
+  "title": "归并排序、二分查找与边界查找",
+  "stage": "core",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C4"
+  ],
+  "estimatedMinutes": 40,
+  "editablePaths": [
+    "src"
+  ]
+}

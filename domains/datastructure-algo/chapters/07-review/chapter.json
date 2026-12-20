@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "07-review",
+  "title": "复习：题型索引与补充专题",
+  "order": 70,
+  "stage": "core",
+  "kind": "review",
+  "estimatedMinutes": 20,
+  "coreConceptIds": []
+}

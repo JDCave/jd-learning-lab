@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "sourcePrompt": "prompt.txt",
+  "coreConcepts": [
+    {
+      "id": "C1",
+      "title": "<Core concept 1>",
+      "whyImportant": "<Why it matters>",
+      "scenarios": [
+        "<Real high-frequency scenario A>",
+        "<Real high-frequency scenario B>"
+      ],
+      "coverageRationale": "<Why these core concepts cover about 80% of usage scenarios>",
+      "analogy": "<Everyday-life analogy>"
+    },
+    {
+      "id": "C2",
+      "title": "<Core concept 2>",
+      "whyImportant": "<Why it matters>",
+      "scenarios": [
+        "<Real high-frequency scenario A>"
+      ],
+      "coverageRationale": "<Coverage rationale>",
+      "analogy": "<Everyday-life analogy>"
+    },
+    {
+      "id": "C3",
+      "title": "<Core concept 3>",
+      "whyImportant": "<Why it matters>",
+      "scenarios": [
+        "<Real high-frequency scenario A>"
+      ],
+      "coverageRationale": "<Coverage rationale>",
+      "analogy": "<Everyday-life analogy>"
+    }
+  ],
+  "excludedNaturalItems": [
+    {
+      "item": "<Important knowledge that is inevitably encountered in practice and excluded from the core>",
+      "whereEncountered": "<Where the learner meets it in setup or exercises>"
+    }
+  ],
+  "delayedConcepts": [
+    {
+      "id": "D1",
+      "title": "<Delayable concept 1>",
+      "whyDelayable": "<Why it can be delayed>",
+      "impactIfSkipped": "<Impact of not learning it now>"
+    },
+    {
+      "id": "D2",
+      "title": "<Delayable concept 2>",
+      "whyDelayable": "<Why it can be delayed>",
+      "impactIfSkipped": "<Impact of not learning it now>"
+    },
+    {
+      "id": "D3",
+      "title": "<Delayable concept 3>",
+      "whyDelayable": "<Why it can be delayed>",
+      "impactIfSkipped": "<Impact of not learning it now>"
+    }
+  ],
+  "weeklyMvp": {
+    "title": "<Weekly MVP name>",
+    "goal": "<Minimum goal completable within one week>",
+    "estimatedDays": 7,
+    "chapterId": "<mvp-chapter-id>"
+  },
+  "mentalModel": {
+    "title": "<Mental model name>",
+    "statement": "<One-sentence principle>",
+    "explanation": "<Explanation>",
+    "expertVsNovice": "<Key difference between experts and ordinary practitioners>"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "<chapter-id>",
+  "title": "<Chapter title>",
+  "order": 10,
+  "stage": "core",
+  "kind": "concept",
+  "estimatedMinutes": 45,
+  "coreConceptIds": [
+    "C1"
+  ]
+}

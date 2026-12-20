@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "linear-advanced-01",
+  "title": "前缀和、差分数组与链表进阶",
+  "stage": "extension",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C1"
+  ],
+  "estimatedMinutes": 90,
+  "editablePaths": [
+    "src"
+  ]
+}

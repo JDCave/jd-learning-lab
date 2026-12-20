@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "rust",
+  "title": "Rust 核心编程",
+  "description": "面向有编程基础的学习者，围绕所有权与借用、类型建模、Trait 与泛型、错误处理、集合与迭代器，建立能够编写并测试 Rust 程序的核心基础。",
+  "language": "zh-CN",
+  "toolchain": "rust-cargo",
+  "order": 10
+}

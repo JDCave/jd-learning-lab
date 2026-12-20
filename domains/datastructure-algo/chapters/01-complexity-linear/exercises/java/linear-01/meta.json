@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "linear-01",
+  "title": "数组、链表、栈与队列基础",
+  "stage": "core",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C1"
+  ],
+  "estimatedMinutes": 35,
+  "editablePaths": [
+    "src"
+  ]
+}

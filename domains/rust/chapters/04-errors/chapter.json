@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "04-errors",
+  "title": "Result、Option 与错误传播",
+  "order": 40,
+  "stage": "core",
+  "kind": "concept",
+  "estimatedMinutes": 60,
+  "coreConceptIds": [
+    "C4"
+  ]
+}

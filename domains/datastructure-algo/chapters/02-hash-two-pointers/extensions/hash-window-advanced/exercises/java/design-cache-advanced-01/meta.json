@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "design-cache-advanced-01",
+  "title": "LRU 缓存与最小栈",
+  "stage": "extension",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C2",
+    "C1"
+  ],
+  "estimatedMinutes": 60,
+  "editablePaths": [
+    "src"
+  ]
+}

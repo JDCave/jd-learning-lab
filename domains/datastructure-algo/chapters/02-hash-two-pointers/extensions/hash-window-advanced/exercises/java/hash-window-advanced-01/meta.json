@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "hash-window-advanced-01",
+  "title": "三数之和、窗口计数与单调结构",
+  "stage": "extension",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C2",
+    "D3"
+  ],
+  "estimatedMinutes": 90,
+  "editablePaths": [
+    "src"
+  ]
+}

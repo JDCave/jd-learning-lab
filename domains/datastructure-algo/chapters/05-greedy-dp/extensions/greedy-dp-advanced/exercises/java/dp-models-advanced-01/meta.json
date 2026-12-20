@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "dp-models-advanced-01",
+  "title": "树形、状态机与字符串切分动态规划",
+  "stage": "extension",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C3",
+    "C5",
+    "D1"
+  ],
+  "estimatedMinutes": 90,
+  "editablePaths": [
+    "src"
+  ]
+}

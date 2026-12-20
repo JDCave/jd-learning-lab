@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "strings-bit-math",
+  "title": "字符串高级匹配、位运算与数学",
+  "stage": "extension",
+  "chapterId": "07-review",
+  "delayedConceptIds": [
+    "D3"
+  ],
+  "topics": [
+    "KMP 字符串匹配",
+    "Manacher 最长回文子串",
+    "atoi 字符串转换整数",
+    "双指针回文判断",
+    "字符串异位词分组",
+    "位运算技巧",
+    "消去最后一个 1",
+    "异或去重",
+    "颠倒二进制位",
+    "只出现一次的数字 II",
+    "位掩码优化",
+    "N 皇后 II（位运算优化）",
+    "埃氏筛质数",
+    "GCD 与 LCM",
+    "字符串大数加减乘",
+    "整数反转",
+    "回文数",
+    "整数溢出处理",
+    "阶乘后的零",
+    "平方根"
+  ],
+  "estimatedMinutes": 180
+}

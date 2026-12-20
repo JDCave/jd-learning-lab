@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "02-hash-two-pointers",
+  "title": "哈希映射、双指针与滑动窗口",
+  "order": 20,
+  "stage": "core",
+  "kind": "concept",
+  "estimatedMinutes": 50,
+  "coreConceptIds": [
+    "C2"
+  ]
+}

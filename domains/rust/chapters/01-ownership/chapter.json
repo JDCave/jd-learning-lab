@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "01-ownership",
+  "title": "所有权与借用",
+  "order": 10,
+  "stage": "core",
+  "kind": "concept",
+  "estimatedMinutes": 60,
+  "coreConceptIds": [
+    "C1"
+  ]
+}

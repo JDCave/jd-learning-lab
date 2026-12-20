@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "tree-heap-advanced-01",
+  "title": "树与 BST 进阶、Top K 与堆",
+  "stage": "extension",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C3",
+    "C4"
+  ],
+  "estimatedMinutes": 90,
+  "editablePaths": [
+    "src"
+  ]
+}

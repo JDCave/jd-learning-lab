@@ -1,0 +1,7 @@
+# Domain lab generation inputs (not tracked)
+domains/*/prompt.txt
+domains/*/learning-target.md
+domains/*/*-learning-target.md
+
+.lab-backups
+.memsearch

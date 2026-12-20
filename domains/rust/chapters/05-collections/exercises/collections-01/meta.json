@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "collections-01",
+  "title": "词频统计：集合、迭代器与闭包",
+  "stage": "core",
+  "adapter": "rust-cargo",
+  "concepts": [
+    "C5"
+  ],
+  "estimatedMinutes": 30,
+  "editablePaths": [
+    "src"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "strings-bit-math-01",
+  "title": "KMP、回文、位运算与数学",
+  "stage": "extension",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "D3",
+    "C4",
+    "C5"
+  ],
+  "estimatedMinutes": 100,
+  "editablePaths": [
+    "src"
+  ]
+}

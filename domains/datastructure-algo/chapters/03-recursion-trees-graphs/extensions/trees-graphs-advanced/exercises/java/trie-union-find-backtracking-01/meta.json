@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "trie-union-find-backtracking-01",
+  "title": "Trie、并查集、树状数组与回溯",
+  "stage": "extension",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C3",
+    "D3"
+  ],
+  "estimatedMinutes": 110,
+  "editablePaths": [
+    "src"
+  ]
+}

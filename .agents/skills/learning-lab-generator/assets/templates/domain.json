@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "<domain-id>",
+  "title": "<Domain title>",
+  "description": "<One-sentence description of the domain scope>",
+  "language": "<language-tag>",
+  "toolchain": "<adapter-id>",
+  "order": 10
+}

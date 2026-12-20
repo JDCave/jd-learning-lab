@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "errors-01",
+  "title": "配置解析：自定义错误与 ? 传播",
+  "stage": "core",
+  "adapter": "rust-cargo",
+  "concepts": [
+    "C4"
+  ],
+  "estimatedMinutes": 30,
+  "editablePaths": [
+    "src"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "sort-search-advanced",
+  "title": "排序进阶、二分变体与分治",
+  "stage": "extension",
+  "chapterId": "04-sort-binary-search",
+  "delayedConceptIds": [],
+  "topics": [
+    "快速排序",
+    "堆排序",
+    "计数排序",
+    "桶排序",
+    "基数排序",
+    "排序稳定性对比",
+    "数组逆序对",
+    "旋转有序数组搜索",
+    "查找峰值",
+    "二分答案",
+    "分治 Pow(x,n)",
+    "不同的二叉搜索树 II",
+    "最大子数组和（分治解法）",
+    "颜色分类",
+    "最大数"
+  ],
+  "estimatedMinutes": 150
+}

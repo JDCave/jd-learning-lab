@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "graph-advanced-01",
+  "title": "拓扑排序、最短路径与最小生成树",
+  "stage": "extension",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C3",
+    "D2"
+  ],
+  "estimatedMinutes": 100,
+  "editablePaths": [
+    "src"
+  ]
+}

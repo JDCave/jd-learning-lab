@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "stack-queue-advanced-01",
+  "title": "表达式求值、路径简化与循环队列",
+  "stage": "extension",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C1"
+  ],
+  "estimatedMinutes": 60,
+  "editablePaths": [
+    "src"
+  ]
+}

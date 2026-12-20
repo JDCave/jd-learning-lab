@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "datastructure-algo",
+  "title": "数据结构与算法",
+  "description": "围绕面试高频题型，掌握复杂度分析、线性结构、哈希与双指针窗口、递归树图、排序二分、贪心与动态规划，并用 Java 完成可验证练习。",
+  "language": "zh-CN",
+  "toolchain": "java-javac",
+  "order": 20
+}

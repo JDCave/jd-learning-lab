@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "linear-advanced",
+  "title": "数组、链表、栈与队列进阶",
+  "stage": "extension",
+  "chapterId": "01-complexity-linear",
+  "delayedConceptIds": [],
+  "topics": [
+    "前缀和",
+    "差分数组",
+    "原地数组修改",
+    "矩阵与螺旋遍历",
+    "接雨水",
+    "链表虚拟头节点",
+    "快慢指针",
+    "K 个一组翻转链表",
+    "链表判环与相交",
+    "链表排序",
+    "复制带随机指针的链表",
+    "逆波兰表达式求值",
+    "简化路径",
+    "用栈实现队列",
+    "用队列实现栈",
+    "循环队列"
+  ],
+  "estimatedMinutes": 180
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "04-sort-binary-search",
+  "title": "排序、二分与分治",
+  "order": 40,
+  "stage": "core",
+  "kind": "concept",
+  "estimatedMinutes": 50,
+  "coreConceptIds": [
+    "C4"
+  ]
+}

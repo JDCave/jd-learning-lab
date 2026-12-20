@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "hash-window-01",
+  "title": "哈希计数、双指针与滑动窗口",
+  "stage": "core",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C2"
+  ],
+  "estimatedMinutes": 35,
+  "editablePaths": [
+    "src"
+  ]
+}

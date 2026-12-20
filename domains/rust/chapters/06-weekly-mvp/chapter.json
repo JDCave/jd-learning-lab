@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "06-weekly-mvp",
+  "title": "一周 MVP：支出记录器",
+  "order": 60,
+  "stage": "core",
+  "kind": "mvp",
+  "estimatedMinutes": 360,
+  "coreConceptIds": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ]
+}

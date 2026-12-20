@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "id": "00-guide",
+  "title": "学习指南：20% 核心与 80% 扩展地图",
+  "order": 0,
+  "stage": "core",
+  "kind": "guide",
+  "estimatedMinutes": 20,
+  "coreConceptIds": []
+}

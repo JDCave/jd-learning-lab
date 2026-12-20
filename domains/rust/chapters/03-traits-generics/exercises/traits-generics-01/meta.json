@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "traits-generics-01",
+  "title": "通知渠道：Trait、泛型与动态分发",
+  "stage": "core",
+  "adapter": "rust-cargo",
+  "concepts": [
+    "C3"
+  ],
+  "estimatedMinutes": 30,
+  "editablePaths": [
+    "src"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "greedy-intervals-advanced-01",
+  "title": "跳跃游戏 II、合并区间与加油站",
+  "stage": "extension",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C5"
+  ],
+  "estimatedMinutes": 70,
+  "editablePaths": [
+    "src"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "data-modeling-01",
+  "title": "工单建模：结构体、枚举与模式匹配",
+  "stage": "core",
+  "adapter": "rust-cargo",
+  "concepts": [
+    "C2"
+  ],
+  "estimatedMinutes": 25,
+  "editablePaths": [
+    "src"
+  ]
+}

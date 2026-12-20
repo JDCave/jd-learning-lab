@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "tree-graph-01",
+  "title": "二叉树遍历、BST 验证与网格搜索",
+  "stage": "core",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C3"
+  ],
+  "estimatedMinutes": 45,
+  "editablePaths": [
+    "src"
+  ]
+}

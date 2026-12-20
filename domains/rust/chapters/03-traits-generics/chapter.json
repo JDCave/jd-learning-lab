@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "03-traits-generics",
+  "title": "Trait 与泛型",
+  "order": 30,
+  "stage": "core",
+  "kind": "concept",
+  "estimatedMinutes": 75,
+  "coreConceptIds": [
+    "C3"
+  ]
+}

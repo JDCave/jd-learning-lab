@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "05-greedy-dp",
+  "title": "贪心与动态规划",
+  "order": 50,
+  "stage": "core",
+  "kind": "concept",
+  "estimatedMinutes": 55,
+  "coreConceptIds": [
+    "C5"
+  ]
+}

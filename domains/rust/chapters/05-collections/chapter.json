@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "05-collections",
+  "title": "集合、迭代器与闭包",
+  "order": 50,
+  "stage": "core",
+  "kind": "concept",
+  "estimatedMinutes": 60,
+  "coreConceptIds": [
+    "C5"
+  ]
+}

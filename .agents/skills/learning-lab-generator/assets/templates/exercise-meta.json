@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "<exercise-id>",
+  "title": "<Exercise title>",
+  "stage": "core",
+  "adapter": "<adapter-id>",
+  "language": "<language-id>",
+  "concepts": [
+    "C1"
+  ],
+  "estimatedMinutes": 15,
+  "editablePaths": [
+    "src"
+  ]
+}

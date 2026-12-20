@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "greedy-dp-01",
+  "title": "贪心选择与一维动态规划",
+  "stage": "core",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C5"
+  ],
+  "estimatedMinutes": 40,
+  "editablePaths": [
+    "src"
+  ]
+}

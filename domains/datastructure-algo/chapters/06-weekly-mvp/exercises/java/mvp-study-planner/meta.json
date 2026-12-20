@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "mvp-study-planner",
+  "title": "一周 MVP：学习任务规划器",
+  "stage": "core",
+  "adapter": "java-javac",
+  "language": "java",
+  "concepts": [
+    "C1",
+    "C2",
+    "C3",
+    "C4",
+    "C5"
+  ],
+  "estimatedMinutes": 180,
+  "editablePaths": [
+    "src"
+  ]
+}

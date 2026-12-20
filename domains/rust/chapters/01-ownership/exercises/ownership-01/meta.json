@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "id": "ownership-01",
+  "title": "字符串所有权：移动与借用",
+  "stage": "core",
+  "adapter": "rust-cargo",
+  "concepts": [
+    "C1"
+  ],
+  "estimatedMinutes": 20,
+  "editablePaths": [
+    "src"
+  ]
+}
